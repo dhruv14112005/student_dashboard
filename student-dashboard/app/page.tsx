@@ -4,6 +4,8 @@ import SkeletonGrid from '@/components/SkeletonGrid'
 import HeroTile from '@/components/HeroTile'
 import ActivityTileWrapper from '@/components/ActivityTileWrapper'
 
+export const dynamic = 'force-dynamic'
+
 export default function Home() {
   return (
     <div style={{ padding: '2rem', maxWidth: '1400px' }}>
