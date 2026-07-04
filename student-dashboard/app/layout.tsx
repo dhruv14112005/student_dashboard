@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import './globals.css'
 import Sidebar from '@/components/Sidebar'
 import MobileNav from '@/components/MobileNav'
+import { Analytics } from '@vercel/analytics/next'
 
 export const metadata: Metadata = {
   title: 'Student Dashboard',
@@ -29,6 +30,7 @@ export default function RootLayout({
           </main>
           <MobileNav />
         </div>
+        <Analytics />
       </body>
     </html>
   )
